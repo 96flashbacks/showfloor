@@ -902,7 +902,7 @@ void radial_camera_move(struct Camera *c) {
                         if (gCameraMovementFlags & CAM_FLAG_SPAWN) rotateSpeed = 0x38;
                         break;
                     case LEVEL_LLL:
-                        rotateSpeed = 100;
+                        rotateSpeed = 125;
                         if (gCameraMovementFlags & CAM_FLAG_SPAWN) rotateSpeed = 0x12;
                         break;
                     case LEVEL_CCM:
